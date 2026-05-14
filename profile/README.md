@@ -25,10 +25,6 @@ Where work meets the living. Vaccination, cleaning, feed, shearing, manure. Insi
 - **Brittany roots, no fixed borders.** Based in Lorient, built to grow farm by farm with the same standards everywhere we go.
 - **A young company, by design.** We chose the new tools and the new methods. We have no thirty-year-old habits to defend.
 
-## The website
-
-[`website`](https://github.com/douar-group/website) is the source for [douargroup.com](https://douargroup.com). Static site built with Astro 4, shipping zero JavaScript by default. French and English. Deployed automatically to an OVH VPS on every push to `main`.
-
 ## Contact
 
 - **Founder**: Florian Pasco
