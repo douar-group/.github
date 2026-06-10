@@ -1,8 +1,8 @@
-# DOUAR Group
+# Douar Group
 
 **Agricultural contracting from Brittany. Engineering applied to the soil.**
 
-DOUAR Group is a French agricultural contractor. We bring engineering practice at the service of agriculture. The name comes from *douar*, the Breton word for the soil.
+Douar Group is a French agricultural contractor. We bring engineering practice at the service of agriculture. The name comes from *douar*, the Breton word for the soil.
 
 Founded in 2026 in Lorient, Brittany. We are starting at home and growing farm by farm, region by region, with the same engineering standards everywhere we go.
 
@@ -32,4 +32,4 @@ Where work meets the living. Vaccination, cleaning, feed, shearing, manure. Insi
 - **Phone**: +33 7 67 64 79 28
 - **Location**: Lorient, Brittany, France
 
-*DOUAR Group SAS. © 2026.*
+*Douar Group SAS. © 2026.*
