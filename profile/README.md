@@ -1,35 +1,38 @@
 # Douar Group
 
-**Agricultural contracting from Brittany. Engineering applied to the soil.**
+**Engineering practice, brought to agricultural contracting.**
 
-Douar Group is a French agricultural contractor. We bring engineering practice at the service of agriculture. The name comes from *douar*, the Breton word for the soil.
-
-Founded in 2026 in Lorient, Brittany. We are starting at home and growing farm by farm, region by region, with the same engineering standards everywhere we go.
+Douar Group is a French agricultural contractor from Brittany, covering field work and barn work through one app. Founded 2026 in Lorient.
 
 [**douargroup.com**](https://douargroup.com)
 
-## Two divisions
+---
 
-### Park, the field
+## Which one are you?
 
-Where work meets the land. Ploughing, sowing, irrigation, harvest. From the first furrow to the last sheaf, we tend the field with our own equipment and a team that learns your land.
+### Farmer — [book a service →](https://douargroup.com/en/app/)
 
-### Kraou, the stable
+Field or barn work, priced up front, booked in the app in two taps.
 
-Where work meets the living. Vaccination, cleaning, feed, shearing, manure. Inside the barn, the work that keeps animals well, buildings clean, and schedules met. Welfare comes first.
+### Investor — [view the investor page →](https://douargroup.com/en/investors/)
 
-## What makes us different
+Market, product, traction and team, the case for Douar Group.
 
-- **Engineering applied to the soil.** Robotics, AI, and computer vision where they really make a difference. Not as a slogan, part of the daily job on the field.
-- **A crew on site, not a call center.** Every project is managed by a team that visits your farm and gets to know your land and your animals.
-- **Brittany roots, no fixed borders.** Based in Lorient, built to grow farm by farm with the same standards everywhere we go.
-- **A young company, by design.** We chose the new tools and the new methods. We have no thirty-year-old habits to defend.
+### Contractor — [see how it works →](https://douargroup.com/en/partners/)
+
+Bring your equipment or your crew, get matched with jobs through the app.
+
+---
+
+## Two worlds, one standard
+
+- **Field (Douar Park).** Ploughing, sowing, irrigation, harvest.
+- **Barn (Douar Kraou).** Vaccination, cleaning, feed, shearing, manure.
 
 ## Contact
 
-- **Founder**: Florian Pasco
-- **Email**: pasco.florian.pro@gmail.com
-- **Phone**: +33 7 67 64 79 28
-- **Location**: Lorient, Brittany, France
+- Florian Pasco, founder — pasco.florian.pro@gmail.com
+- +33 7 67 64 79 28
+- Lorient, Brittany, France
 
 *Douar Group SAS. © 2026.*
